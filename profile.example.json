@@ -1,0 +1,9 @@
+{
+  "name": "Candidate Name",
+  "experience_years": 3,
+  "current_role": "Security Engineer",
+  "skills": ["SIEM", "Python"],
+  "notice_period": "Negotiable",
+  "work_mode_preference": "Hybrid / Remote",
+  "resume_path": "./resume.example.pdf"
+}
