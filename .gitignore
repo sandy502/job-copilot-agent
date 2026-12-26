@@ -9,3 +9,8 @@ tracker.db
 profile.json
 resume.pdf
 urls.txt
+
+# Resumes & CV variants
+*.pdf
+*Resume*.pdf
+*resume*.pdf
